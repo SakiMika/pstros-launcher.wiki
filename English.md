@@ -237,7 +237,7 @@ When reporting a problem, include:
 
 ---
 
-## Project Status / Trạng thái dự án
+## Trạng thái dự án
 
 This project is experimental. J2ME compatibility varies between games.
 
