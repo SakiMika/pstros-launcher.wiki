@@ -6,8 +6,6 @@
 
 ---
 
-## English
-
 ### 1. Introduction
 
 **PSTROS NDS Laucher Build** is a Pstros/KVM launcher designed to quickly run J2ME `.jar` files directly from FAT storage on Nintendo DS and Nintendo DSi.
